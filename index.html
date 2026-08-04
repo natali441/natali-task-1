@@ -1,186 +1,351 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="eng">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./reset.css">
-    <link rel="stylesheet" href="./style.css">
-    <title>ნინო ბერიძე</title>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ეტალონი — ამბები · ანალიზი · ადამიანები</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;600;700&family=Noto+Serif+Georgian:wght@600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./style.css" />
 </head>
 <body>
-    <header class="header">
-        <a href="#" class="brand">ნინო ბერიძე</a>
 
-        <nav class="nav">
-            <ul>
-                <li><a href="#" class="active">მთავარი</a></li>
-                <li><a href="#">პორტფოლიო</a></li>
-                <li><a href="#">სერვისები</a></li>
-                <li><a href="#">ჩემს შესახებ</a></li>
-            </ul>
-        </nav>
+<!-- utility bar -->
+<div class="utility">
+  <div class="wrap">
+    <div class="left">
+      <span>ხუთშაბათი, 30 ივლისი 2026</span>
+      <span>თბილისი +31°</span>
+      <span>1 USD = 2.64 ₾</span>
+    </div>
+    <div class="right" style="display:flex;align-items:center;gap:24px;">
+      <a href="#">გამოწერა</a>
+      <a href="#">ბეჭდური ვერსია</a>
+      <span class="lang"><span class="active">ქარ</span><a href="#">ENG</a></span>
+    </div>
+  </div>
+</div>
 
-        <a href="#" class="header-cta">დაჯავშნე გადაღება</a>
-    </header>
+<!-- masthead -->
+<header class="masthead">
+  <div class="wrap">
+    <div class="edition"><strong>დამოუკიდებელი რედაქცია</strong>№ 214 · კვირის გამოცემა</div>
+    <div class="brand">
+      <div class="logo">ეტალონი</div>
+      <div class="tagline">ამბები · ანალიზი · ადამიანები</div>
+    </div>
+    <div class="actions">
+      <input class="search" type="text" placeholder="ძებნა..." aria-label="ძებნა" />
+      <button class="btn-brick">შესვლა</button>
+    </div>
+  </div>
+  <nav class="main">
+    <div class="wrap">
+      <a href="#" class="active">მთავარი</a>
+      <a href="#">პოლიტიკა</a>
+      <a href="#">ეკონომიკა</a>
+      <a href="#">საზოგადოება</a>
+      <a href="#">კულტურა</a>
+      <a href="#">სპორტი</a>
+      <a href="#">მეცნიერება</a>
+      <a href="#">ვიდეო</a>
+      <a href="#" class="push">ჟურნალისტური ეთიკა</a>
+      <a href="#" class="live-link"><span class="dot"></span>პირდაპირი</a>
+    </div>
+  </nav>
+</header>
 
-    <main>
-        <section class="hero-section">
-            <div class="hero-copy">
-                <p class="hero">ქორწილი . პორტრეტი . რეპორტაჟი</p>
-                <h1>ბუნებრივი შუქი, დადგმის გარეშე</h1>
-                <p class="hero-text">ვმუშაობ თბილისსა და კახეთში. ერთი დღე - ორასამდე დამუშავებული კადრი, რომელშიც ხმაური, სიცილი და პაუზები ერთნაირად ჩანს.</p>
-                <div class="hero-actions">
-                    <a href="#" class="primary-button">ნახე პორტფოლიო</a>
-                    <a href="#" class="secondary-button">ფასები</a>
-                </div>
-            </div>
+<!-- ticker -->
+<div class="ticker">
+  <div class="wrap">
+    <span class="tag-live">უახლესი</span>
+    <span class="item">პარლამენტმა ბიუჯეტის შესწორება მეორე მოსმენით მიიღო</span>
+    <span class="item">ანალიზის პორტის ტენდერი კვლავ გადაიდო</span>
+    <span class="item">ეროვნული ბანკმა განაკვეთი 8%-ზე დატოვა</span>
+    <span class="time">განახლდა 09:42</span>
+  </div>
+</div>
 
-            <div class="hero-visual">
-                <div class="hero-large">
-                    <span>552 × 200</span>
-                </div>
-                <div class="hero-grid">
-                    <div class="hero-small"><span>264 × 240</span></div>
-                    <div class="hero-small"><span>264 × 240</span></div>
-                </div>
-            </div>
-        </section>
-
-        <section class="stats-section">
-            <div class="stats-grid">
-                <div class="stat">
-                    <h2>240</h2>
-                    <p>გადაღებული ქორწილი</p>
-                </div>
-                <div class="stat">
-                    <h2>11</h2>
-                    <p>წელი პროფესიაში</p>
-                </div>
-                <div class="stat">
-                    <h2>14</h2>
-                    <p>ქვეყანა მარშრუტზე</p>
-                </div>
-                <div class="stat">
-                    <h2>72სთ</h2>
-                    <p>გადარჩეული კადრების ვადა</p>
-                </div>
-            </div>
-        </section>
-
-        <section class="services-section">
-            <div class="services-header">
-                <p class="section-label">სერვისები</p>
-                <a href="#" class="link-more">ყველა ფასი →</a>
-            </div>
-            <h2 class="services-title">სამი პაკეტი, სამი განსხვავებული დღე</h2>
-            <div class="services-grid">
-                <article class="service-card">
-                    <div class="service-photo"><span>სურათი 4:3</span></div>
-                    <div class="service-body">
-                        <h3 class="service-title">ქორწილის სრული დღე</h3>
-                        <p class="service-description">დილის მზადებიდან ღამის ცეკვამდე. ორი ფოტოგრაფი, 400+ კადრი, ონლაინ გალერέα.</p>
-                        <p class="service-price">2400 ₾-დან</p>
-                    </div>
-                </article>
-                <article class="service-card">
-                    <div class="service-photo"><span>სურათი 4:3</span></div>
-                    <div class="service-body">
-                        <h3 class="service-title">პორტრეტული სესია</h3>
-                        <p class="service-description">ორი საათი სტუდიაში ან ქალაქში. 30 დამუშავებული ფოტო, ორი ტანსაცმლის ცვლა.</p>
-                        <p class="service-price">450 ₾-დან</p>
-                    </div>
-                </article>
-                <article class="service-card">
-                    <div class="service-photo"><span>სურათი 4:3</span></div>
-                    <div class="service-body">
-                        <h3 class="service-title">ბრენდის რეპორტაჟი</h3>
-                        <p class="service-description">სამუშაო პროცესი, გუნდი და პროდუქტი - ერთ დღეში, თქვენს სივრცეში.</p>
-                        <p class="service-price">900 ₾-დან</p>
-                    </div>
-                </article>
-            </div>
-        </section>
-
-        <section class="booking-section">
-            <div class="booking-copy">
-                <p class="section-label">დაჯავშნა</p>
-                <h2 class="booking-title">მოგვწერე თარიღი</h2>
-                <p class="booking-text">ერთ დღეს მხოლოდ ერთ გადაღებას ვიღებ. პასუხს 24 საათში მიიღებ - ხელმისაწვდომობით და სრული ფასით.</p>
-                <div class="booking-contact">
-                    <p>+995 555 12 34 56</p>
-                    <p>studio@ninoberidze.ge</p>
-                </div>
-            </div>
-            <div class="booking-form">
-                <div class="form-row">
-                    <div class="static-field">
-                        <span class="field-label">სახელი</span>
-                        <div class="field-box">ნინო</div>
-                    </div>
-                    <div class="static-field">
-                        <span class="field-label">ელფოსტა</span>
-                        <div class="field-box">mail@example.ge</div>
-                    </div>
-                </div>
-                <div class="form-row">
-                    <div class="static-field">
-                        <span class="field-label">გადაღების ტიპი</span>
-                        <div class="field-box">ქორწილი</div>
-                    </div>
-                    <div class="static-field">
-                        <span class="field-label">სასურველი თარიღი</span>
-                        <div class="field-box">12.09.2026</div>
-                    </div>
-                </div>
-                <div class="static-field full-width">
-                    <span class="field-label">მოგვიყევი დღეზე</span>
-                    <div class="field-box field-box-large">ადგილი, სტუმრების რაოდენობა, განწყობა...</div>
-                </div>
-                <div class="static-field checkbox-static full-width">
-                    <div class="checkbox-box"></div>
-                    <span>თანახმა ვარ, მივიღო პასუხი ელფოსტაზე</span>
-                </div>
-                <button class="submit-button">გაგზავნა</button>
-            </div>
-        </section>
-    </main>
-
-    <footer class="site-footer">
-        <div class="footer-top">
-            <div class="footer-branding">
-                <h2>ნინო ბერიძე</h2>
-                <p>ქორწილისა და პორტრეტის ფოტოგრაფი. სტუდია თბილისში, ვაჟა-ფშაველას 42.</p>
-            </div>
-            <div class="footer-links">
-                <div>
-                    <p class="footer-heading">გვერდები</p>
-                    <ul>
-                        <li><a href="#">პორტფოლიო</a></li>
-                        <li><a href="#">სერვისები</a></li>
-                        <li><a href="#">ჩემს შესახებ</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <p class="footer-heading">სოციალური</p>
-                    <ul>
-                        <li><a href="#">Instagram</a></li>
-                        <li><a href="#">Behance</a></li>
-                        <li><a href="#">Pinterest</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <p class="footer-heading">კონტაქტი</p>
-                    <ul>
-                        <li>+995 555 12 34 56</li>
-                        <li>studio@ninoberidze.ge</li>
-                    </ul>
-                </div>
-            </div>
+<!-- hero -->
+<div class="wrap">
+  <section class="hero-grid">
+    <article class="hero">
+      <div class="kicker">კვლევა · 14 წუთი კითხვა</div>
+      <div class="ph">სურათი 776 × 420 · 16:9</div>
+      <h1>ხუთი წელი მშენებლობის შემდეგ: რას აჩვენებს კახეთის გზის რეალური ხარჯი</h1>
+      <p class="lead">რედაქციამ 340 ტენდერი შეადარა და აღმოაჩინა, რომ საბოლოო ხარჯი საწყის შეფასებას 41 პროცენტით აღემატება. მუნიციპალიტეტების ნაწილი დღემდე ვერ ხსნის განსხვავებას.</p>
+      <div class="byline">
+        <div class="who">
+          <div class="avatar"></div>
+          <div>
+            <div class="name">თამარ კვარაცხელია</div>
+            <div class="meta">გამომძიებელი რეპორტიორი · 30 ივლისი, 08:15</div>
+          </div>
         </div>
-        <div class="footer-bottom">
-            <p>© 2026 ნინო ბერიძე. ყველა უფლება დაცულია.</p>
-            <p>დამზადებულია სასწავლო მიზნით</p>
+        <div class="share"><span>შ</span><span>გ</span></div>
+      </div>
+    </article>
+
+    <aside class="side">
+      <h3>ყველაზე კითხვადი</h3>
+      <div class="rule"></div>
+      <ul class="mostread">
+        <li><span class="num">1</span><span class="t">რატომ გაძვირდა ბინის ქირა ვაკეში 22%-ით</span></li>
+        <li><span class="num">2</span><span class="t">ბათუმის ბულვარის რეკონსტრუქცია ისევ გაჩერდა</span></li>
+        <li><span class="num">3</span><span class="t">ხელოვნური ინტელექტი საქართველოს სასამართლოებში</span></li>
+        <li><span class="num">4</span><span class="t">ლელო რაგბის ნაკრების ახალი შემადგენლობა</span></li>
+      </ul>
+      <div class="adbox">
+        <div class="lbl">რეკლამა</div>
+        <div class="ph">184 × 220</div>
+      </div>
+    </aside>
+  </section>
+</div>
+
+<!-- also main -->
+<div class="wrap">
+  <section>
+    <div class="sec-head"><h2>ასევე მთავარი</h2></div>
+    <div class="cards4">
+      <article>
+        <div class="ph">4:3</div>
+        <h4>ღვინის ექსპორტი ევროპაში პირველად გადააჭარბა რუსულ მიმართულებას</h4>
+        <div class="cap">ეკონომიკა · 4 წუთი</div>
+      </article>
+      <article>
+        <div class="ph">4:3</div>
+        <h4>თბილისის მეტროს ახალი ხაზი: სად გაივლის და რა ღირს</h4>
+        <div class="cap">ქალაქი · 6 წუთი</div>
+      </article>
+      <article>
+        <div class="ph">4:3</div>
+        <h4>მასწავლებლების ახალი სქემა: რას იძლევა და რას ითხოვს</h4>
+        <div class="cap">განათლება · 8 წუთი</div>
+      </article>
+      <article>
+        <div class="ph">4:3</div>
+        <h4>სვანეთის სასტუმროები ზაფხულის შუაგულში 90%-ით დაიტვირთა</h4>
+        <div class="cap">ტურიზმი · 3 წუთი</div>
+      </article>
+    </div>
+  </section>
+</div>
+
+<!-- politics & governance -->
+<div class="wrap">
+  <section>
+    <div class="sec-head"><h2>პოლიტიკა და მმართველობა</h2><a href="#">ყველა მასალა →</a></div>
+    <div class="poli-grid">
+      <article class="poli-item">
+        <div class="ph">132×100</div>
+        <div><div class="cat">პარლამენტი</div><h4>ბიუჯეტის შესწორება: სად გადაინაცვლა 480 მილიონი</h4><div class="cap">2 საათის წინ</div></div>
+      </article>
+      <article class="poli-item">
+        <div class="ph">132×100</div>
+        <div><div class="cat">თვითმმართველობა</div><h4>ქუთაისის საკრებულომ ტრანსპორტის ტარიფი შეცვალა</h4><div class="cap">4 საათის წინ</div></div>
+      </article>
+      <article class="poli-item">
+        <div class="ph">132×100</div>
+        <div><div class="cat">სასამართლო</div><h4>უზენაესმა სასამართლომ სამი საქმე უკან დააბრუნა</h4><div class="cap">გუშინ, 19:30</div></div>
+      </article>
+      <article class="poli-item">
+        <div class="ph">132×100</div>
+        <div><div class="cat">დიპლომატია</div><h4>ევროკომისიის ანგარიში: ცხრა რეკომენდაცია შესრულებულია</h4><div class="cap">გუშინ, 16:05</div></div>
+      </article>
+    </div>
+    <div class="cards3">
+      <article><div class="ph">3:2</div></article>
+      <article><div class="ph">3:2</div></article>
+      <article><div class="ph">3:2</div></article>
+    </div>
+  </section>
+</div>
+
+<!-- teaser trio -->
+<div class="wrap">
+  <section class="trio">
+    <article>
+      <div class="cat">ეკონომიკა</div>
+      <h3>მცირე ბიზნესის სესხები: განაკვეთი ისევ იკლებს</h3>
+      <p>ბანკების მონაცემები აჩვენებს, რომ საშუალო განაკვეთი 13.4%-მდე დაეცა.</p>
+    </article>
+    <article>
+      <div class="cat">კულტურა</div>
+      <h3>რუსთაველის თეატრი ახალ სეზონს ხუთი პრემიერით ხსნის</h3>
+      <p>რეპერტუარში ორი ქართული პიესა და ერთი თანამედროვე ოპერაა.</p>
+    </article>
+    <article>
+      <div class="cat">მეცნიერება</div>
+      <h3>ქართველმა ბიოლოგებმა კასპიის ზღვის ახალი სახეობა აღწერეს</h3>
+      <p>კვლევა ჟურნალ Zootaxa-ში გამოქვეყნდა.</p>
+    </article>
+  </section>
+</div>
+
+<!-- rates + opinion -->
+<div class="wrap">
+  <section class="split">
+    <div class="rates">
+      <h3>ბაზრები დღეს</h3>
+      <table>
+        <thead><tr><th>ინსტრუმენტი</th><th>კურსი</th><th>ცვლილება</th></tr></thead>
+        <tbody>
+          <tr><td>USD / GEL</td><td>2.6412</td><td class="up">+0.32%</td></tr>
+          <tr><td>EUR / GEL</td><td>2.9078</td><td class="down">-0.18%</td></tr>
+          <tr><td>ნავთობი Brent</td><td>$74.10</td><td class="up">+1.04%</td></tr>
+          <tr><td>ოქრო</td><td>$2 431</td><td class="down">-0.42%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="opinion">
+      <h3>რედაქციის აზრი</h3>
+      <ul>
+        <li><div class="t">გამჭვირვალობა არ იწყება ანგარიშით - ის მთავრდება მასზე</div><div class="meta">ლევან ჩხარტიშვილი · მთავარი რედაქტორი</div></li>
+        <li><div class="t">რას გვასწავლის კახეთის გზის ისტორია დაგეგმვაზე</div><div class="meta">ანა ჯავახიშვილი · ეკონომისტი</div></li>
+        <li><div class="t">სკოლის სახელმძღვანელო როგორც პოლიტიკური დოკუმენტი</div><div class="meta">ნიკა ხუციშვილი · მკვლევარი</div></li>
+      </ul>
+    </div>
+  </section>
+</div>
+
+<!-- quote -->
+<div class="wrap">
+  <div class="quote">
+    <div class="lbl">დღის ციტატა</div>
+    <blockquote>„ბიუჯეტი პოლიტიკის ყველაზე გულწრფელი დოკუმენტია - ის აჩვენებს, რას ვაფასებთ სინამდვილეში.“</blockquote>
+    <div class="src">ეკონომიკის კომიტეტის სხდომაზე, 29 ივლისი</div>
+  </div>
+</div>
+
+<!-- live + schedule -->
+<div class="wrap">
+  <section>
+    <div class="live-head"><span class="tag-live">LIVE</span><h2>ეკონომიკის კომიტეტის სხდომა</h2></div>
+    <ul class="timeline">
+      <li>
+        <div class="time">09:42</div>
+        <div class="t">კომიტეტმა ხმათა უმრავლესობით მხარი დაუჭირა შესწორებას</div>
+        <p>ხმა მისცა 11 დეპუტატმა, წინააღმდეგ იყო 4. დოკუმენტი პლენარულ სხდომაზე ხვალ განიხილება.</p>
+      </li>
+      <li>
+        <div class="time">09:20</div>
+        <div class="t">ოპოზიციამ ინფრასტრუქტურის ხარჯების აუდიტი მოითხოვა</div>
+        <p>წინადადება კენჭისყრაზე არ დაუყენეს - თავმჯდომარემ პროცედურული საფუძველი მოიხმო.</p>
+      </li>
+      <li>
+        <div class="time">08:55</div>
+        <div class="t">სხდომა დაიწყო, დღის წესრიგში ხუთი საკითხია</div>
+        <p>მთავარი — 2026 წლის ბიუჯეტის მეორე შესწორება და საბაჟო ტარიფების პაკეტი.</p>
+      </li>
+    </ul>
+
+    <div class="schedule">
+      <h3>კვირის გადაცემები</h3>
+      <table>
+        <thead><tr><th>დღე</th><th>გადაცემა</th><th>დრო</th><th>ხანგრძლივობა</th></tr></thead>
+        <tbody>
+          <tr><td>ორშ</td><td>კვირის ანალიზი</td><td>20:00</td><td>55 წთ</td></tr>
+          <tr><td>სამ</td><td>ეკონომიკის საათი</td><td>19:30</td><td>40 წთ</td></tr>
+          <tr><td>ოთხ</td><td>დოკუმენტური ეკრანი</td><td>21:00</td><td>70 წთ</td></tr>
+          <tr><td>ხუთ</td><td>რედაქციის კითხვები</td><td>20:30</td><td>45 წთ</td></tr>
+          <tr><td>პარ</td><td>კულტურის რუკა</td><td>18:00</td><td>35 წთ</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</div>
+
+<!-- stats -->
+<div class="stats">
+  <div class="wrap">
+    <div class="stat"><div class="num">340</div><div class="lbl">გადამოწმებული ტენდერი</div></div>
+    <div class="stat"><div class="num">41%</div><div class="lbl">ხარჯის გადაჭარბება</div></div>
+    <div class="stat"><div class="num">17</div><div class="lbl">მუნიციპალიტეტი კვლევაში</div></div>
+    <div class="stat"><div class="num">6 თვე</div><div class="lbl">კვლევის ხანგრძლივობა</div></div>
+  </div>
+</div>
+
+<!-- newsletter -->
+<div class="wrap">
+  <section class="signup">
+    <div>
+      <div class="kicker">გამოწერა</div>
+      <h2>ყოველ დილით რჩა მთავარი ამბავი</h2>
+      <p>უფასო საწერი წერილი - რედაქციის შერჩევა, ერთი გრაფიკი და ერთი კითხვა დღისთვის. გამოწერის გაუქმება ერთი დაწკაპუნებით.</p>
+      <div class="fine"><strong>34 000 გამომწერი</strong> &nbsp; რეკლამის გარეშე</div>
+    </div>
+    <form onsubmit="return false">
+      <div class="grid2">
+        <div class="field"><label for="n">სახელი</label><input id="n" type="text" placeholder="სახელი" /></div>
+        <div class="field"><label for="e">ელფოსტა</label><input id="e" type="email" placeholder="mail@example.ge" /></div>
+      </div>
+      <div class="group">
+        <label>რუბრიკები</label>
+        <div class="checks">
+          <label><input type="checkbox" checked /> პოლიტიკა</label>
+          <label><input type="checkbox" checked /> ეკონომიკა</label>
+          <label><input type="checkbox" /> კულტურა</label>
         </div>
-    </footer>
+      </div>
+      <div class="group">
+        <label>სიხშირე</label>
+        <div class="pills">
+          <label><input type="radio" name="freq" checked /> ყოველდღე</label>
+          <label><input type="radio" name="freq" /> კვირაში ერთხელ</label>
+          <label><input type="radio" name="freq" /> მხოლოდ კვლევები</label>
+        </div>
+      </div>
+      <label class="consent"><input type="checkbox" /> ვეთანხმები პერსონალური მონაცემების დამუშავებას და კონფიდენციალურობის პოლიტიკას.</label>
+      <button class="btn-dark">გამოწერა</button>
+    </form>
+  </section>
+
+  <section class="topics">
+    <h2>პოპულარული თემები</h2>
+    <div class="tagcloud">
+      <a href="#">ბიუჯეტი 2026</a>
+      <a href="#">ევროინტეგრაცია</a>
+      <a href="#">ინფრასტრუქტურა</a>
+      <a href="#">ღვინის ექსპორტი</a>
+      <a href="#">განათლების რეფორმა</a>
+      <a href="#">თბილისის მეტრო</a>
+      <a href="#">ხელოვნური ინტელექტი</a>
+      <a href="#">კლიმატი</a>
+      <a href="#">ტურიზმი</a>
+    </div>
+  </section>
+</div>
+
+<!-- footer -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo">ეტალონი</div>
+        <p>დამოუკიდებელი ონლაინ გამოცემა. დაფუძნდა 2014 წელს. რედაქცია: თბილისი, ჭავჭავაძის 17.</p>
+        <a href="mailto:redaktsia@etaloni.ge" style="margin-top:12px;">redaktsia@etaloni.ge</a>
+      </div>
+      <div>
+        <h4>რუბრიკები</h4>
+        <a href="#">პოლიტიკა</a><a href="#">ეკონომიკა</a><a href="#">საზოგადოება</a><a href="#">კულტურა</a>
+      </div>
+      <div>
+        <h4>რედაქცია</h4>
+        <a href="#">ჩვენ შესახებ</a><a href="#">ეთიკის კოდექსი</a><a href="#">შესწორებები</a><a href="#">ვაკანსიები</a>
+      </div>
+      <div>
+        <h4>სერვისები</h4>
+        <a href="#">გამოწერა</a><a href="#">არქივი</a><a href="#">RSS</a><a href="#">რეკლამა</a><a href="#">მოგვწერე</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 ეტალონი. მასალის გამოყენება წყაროს მითითებით.</span>
+      <nav><a href="#">წესები</a><a href="#">კონფიდენციალურობა</a><a href="#">Cookies</a></nav>
+    </div>
+  </div>
+</footer>
+
 </body>
 </html>
